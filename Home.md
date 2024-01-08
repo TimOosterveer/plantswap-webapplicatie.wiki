@@ -1,1 +1,9 @@
-Welcome to the plantswap-webapplicatie wiki!
+[🔎 | Analyseren]()
+
+[✏ | Ontwerpen]()
+
+[🛠 | Bouwen]()
+
+[📥 | Integreren]()
+
+[🧩 | Testen]()
