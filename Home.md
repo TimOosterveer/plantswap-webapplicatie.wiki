@@ -1,4 +1,4 @@
-# Plantswap | Final Sprint 
+# Plantswap | last sprint 💀
 
 - [☕ Analyseren](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/1.-Analyseren-%E2%98%95)
 
