@@ -1,11 +1,17 @@
-[🔎 | Analyseren]()
+# Plantswap | Final Sprint 
 
-[✏ | Ontwerpen]()
+- [☕ Analyseren](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/1.-Analyseren-%E2%98%95)
 
-[🛠 | Bouwen]()
+- [🎨 Vormgeven](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/2.-Vormgeven-%F0%9F%8E%A8)
 
-[📥 | Integreren]()
+- [🤺 Bouwen](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/3.-Bouwen-%F0%9F%A4%BA)
 
-[🧩 | Testen]()
+- [🚀 Integreren](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/4.-Integreren-%F0%9F%9A%80)
 
-[☕ | Standups ]()
+- [🧪 Testen](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/5.-Testen-%F0%9F%A7%AA)
+
+
+***
+
+
+- [🏃 Standups](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/6.-Standups-%F0%9F%8F%83)
