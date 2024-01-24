@@ -16,4 +16,5 @@ Na de review is het ook duidelijk wat we kunnen klaarmaken voor de opdrachtgever
 ## notatie oplevering
 Tijdens de oplevering heeft youssra meegeschreven.
 
+![IMG_1138](https://github.com/TimOosterveer/plantswap-webapplicatie/assets/112857270/0f81dcba-8813-4565-9be9-8a965715d731)
 
