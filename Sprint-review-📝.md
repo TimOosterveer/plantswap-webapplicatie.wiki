@@ -1,10 +1,10 @@
-## oplevering
+## oplevering 💪🏻
 Op 24 jan hadden wij de oplevering met onze opdrachtgever. Door omstandigheden hebben wij dit via teams gedaan. Wij hebben onze release candidate getoond. Tijdens deze review hebben we besproken  wat we hebben gefixt sinds de laatste oplevering en heeft de opdrachtgever feedback teruggeven op deze veranderingen (verbeteringen).
 
-## feedback
+## feedback 🧸
 Overal was de opdrachtgever super tevreden over het aangeleverde werk. Er waren een paar bugs die wij tegenkwamen tijdens de oplevering maar die hebben we gelijk genoteerd en gaan we issues van maken in het projectboard.
 
-## overdracht voorbereiden
+## overdracht voorbereiden 🪄
 Na de review is het ook duidelijk wat we kunnen klaarmaken voor de opdrachtgever voor de overdracht omdat het werk aan dit project waarschijnlijk wordt opgepakt door andere studenten later. 
 
 - nieuwe backlog met issues / bugs die nog moeten worden gefixt
@@ -13,7 +13,7 @@ Na de review is het ook duidelijk wat we kunnen klaarmaken voor de opdrachtgever
 - Duidelijke documentatie over installatie , de techstack en  een .env example maken voor duidelijkheid.
 
 
-## notatie oplevering
+## notatie oplevering 📖
 Tijdens de oplevering heeft youssra meegeschreven.
 
 ![IMG_1138](https://github.com/TimOosterveer/plantswap-webapplicatie/assets/112857270/0f81dcba-8813-4565-9be9-8a965715d731)
