@@ -18,4 +18,4 @@
 
 - [🏆 Kampvuur sessie](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/7.-kampvuursessie-%F0%9F%8F%86)
 
-- [Sprint review]()
+- [📝 Sprint review](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/Sprint-review-%F0%9F%93%9D)
