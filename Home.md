@@ -15,3 +15,7 @@
 
 
 - [🏃 Standups](https://github.com/TimOosterveer/plantswap-webapplicatie/wiki/6.-Standups-%F0%9F%8F%83)
+
+- [Kampvuur sessie]()
+
+- [Sprint review]()
