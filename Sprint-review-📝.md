@@ -4,7 +4,7 @@ Op 24 jan hadden wij de oplevering met onze opdrachtgever. Door omstandigheden h
 # Feedback 🧸
 Overal was de opdrachtgever super tevreden over het aangeleverde werk. Er waren een paar bugs die wij tegenkwamen tijdens de oplevering maar die hebben we gelijk genoteerd en gaan we issues van maken in het projectboard.
 
-## overdracht voorbereiden 🪄
+# Overdracht voorbereiden 🪄
 Na de review is het ook duidelijk wat we kunnen klaarmaken voor de opdrachtgever voor de overdracht omdat het werk aan dit project waarschijnlijk wordt opgepakt door andere studenten later. 
 
 - nieuwe backlog met issues / bugs die nog moeten worden gefixt
@@ -16,5 +16,5 @@ Na de review is het ook duidelijk wat we kunnen klaarmaken voor de opdrachtgever
 # Notatie oplevering 📖
 Tijdens de oplevering heeft youssra meegeschreven.
 
-![IMG_1138](https://github.com/TimOosterveer/plantswap-webapplicatie/assets/112857270/0f81dcba-8813-4565-9be9-8a965715d731)
+> <img src="https://github.com/TimOosterveer/plantswap-webapplicatie/assets/112857270/0f81dcba-8813-4565-9be9-8a965715d731" width="40%">
 
